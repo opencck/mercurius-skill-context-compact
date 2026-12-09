@@ -42,7 +42,7 @@
 
 Сабмодуль `skills/context-compact` основного репозитория, без профиля compose и без сервиса.
 
-- [Контекст](../../brief/agent-loop.md#контекст) — сжатие: порог, середина, хвост, заглушка.
+- [Контекст модели](../../brief/agent-loop.md#контекст-модели) — сжатие: порог, середина, хвост, заглушка.
 - [Шаблон пересказа](../../brief/agent-loop.md#шаблон-пересказа-скилл-context-compact) — откуда берётся этот текст.
 
 ref: references/hermes-agent/agent/context_compressor.py@e96221fa:L3826-L3935 (_generate_summary,
